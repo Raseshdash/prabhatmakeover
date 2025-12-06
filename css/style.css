@@ -1,0 +1,36 @@
+/* Basic branding + layout */
+:root{
+  --primary:#d63384; /* pink-ish */
+  --accent:#f8f1f5;
+  --muted:#6c757d;
+}
+
+body{font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+.hero-slide{
+  min-height: 60vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  border-radius: .5rem;
+}
+.hero-overlay{
+  background: linear-gradient(180deg, rgba(0,0,0,0.3), rgba(0,0,0,0.4));
+  color: #fff;
+  padding: 6rem 2rem;
+  text-align: left;
+  max-width: 640px;
+}
+.service-card img{height:200px; object-fit:cover;}
+.testimonial{background:linear-gradient(180deg,#fff,#fff); border-left:4px solid var(--primary);}
+
+footer{background:#111; color:#ddd}
+
+/* Small helpers */
+a.btn-outline-light { border-color: rgba(255,255,255,.4); color: #fff; }
+a.btn-outline-light:hover { background: rgba(255,255,255,.08); }
+
+/* Responsiveness fine-tuning */
+@media (max-width: 768px){
+  .hero-overlay { padding: 3rem 1rem; text-align:center; max-width:100%; }
+  .hero-slide { min-height: 45vh; }
+}
